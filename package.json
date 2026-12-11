@@ -1,0 +1,21 @@
+{
+  "name": "com.ram.controller-tutorial-kit",
+  "version": "1.0.0",
+  "displayName": "Controller Tutorial Kit",
+  "description": "Hands-on VR controller button and grab tutorial for Unity 6. Displays rig controller models (or a flat UGUI diagram fallback) and guides the wearer step-by-step through trigger, grab, and practice ball interactions. Runtime has zero SDK dependencies; optional Meta XR and UGUI/TMP adapters auto-enable when installed.",
+  "unity": "6000.0",
+  "keywords": [
+    "vr",
+    "xr",
+    "tutorial",
+    "onboarding",
+    "controllers",
+    "meta",
+    "ugui"
+  ],
+  "author": {
+    "name": "Ram"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}

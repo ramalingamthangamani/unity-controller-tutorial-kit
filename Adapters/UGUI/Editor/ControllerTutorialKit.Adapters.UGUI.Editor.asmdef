@@ -1,0 +1,30 @@
+{
+    "name": "ControllerTutorialKit.Adapters.UGUI.Editor",
+    "rootNamespace": "ControllerTutorialKit.Adapters.UGUI.EditorTools",
+    "references": [
+        "ControllerTutorialKit",
+        "ControllerTutorialKit.Editor",
+        "ControllerTutorialKit.Adapters.UGUI",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "CONTROLLERTUTORIALKIT_UGUI"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.ugui",
+            "expression": "2.0.0",
+            "define": "CONTROLLERTUTORIALKIT_UGUI"
+        }
+    ],
+    "noEngineReferences": false
+}

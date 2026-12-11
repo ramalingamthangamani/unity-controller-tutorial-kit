@@ -1,0 +1,25 @@
+{
+    "name": "ControllerTutorialKit.Adapters.MetaInteraction",
+    "rootNamespace": "ControllerTutorialKit.Adapters.MetaInteraction",
+    "references": [
+        "ControllerTutorialKit",
+        "Oculus.Interaction"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "CONTROLLERTUTORIALKIT_META_ISDK"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.meta.xr.sdk.interaction",
+            "expression": "",
+            "define": "CONTROLLERTUTORIALKIT_META_ISDK"
+        }
+    ],
+    "noEngineReferences": false
+}
