@@ -1,5 +1,12 @@
 # Controller Tutorial Kit
 
+[![Unity 6](https://img.shields.io/badge/Unity-6000.0-000000?logo=unity&logoColor=white)](https://unity.com/releases/editor/archive)
+[![UPM](https://img.shields.io/badge/UPM-com.ram.controller--tutorial--kit-2563eb)](package.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE.md)
+[![GitHub release](https://img.shields.io/github/v/release/ramalingamthangamani/unity-controller-tutorial-kit?label=release)](https://github.com/ramalingamthangamani/unity-controller-tutorial-kit/releases)
+
+> **Controller Tutorial Kit** — a hands-on VR controller button, trigger, grab and practice tutorial for Unity 6.
+
 A hands-on tutorial that teaches a VR wearer what the buttons on their controllers do, by
 having them press each one. Out of the box it teaches the **trigger** and the **grab button**.
 
@@ -11,7 +18,7 @@ names an XR SDK, Input System, UGUI, or TextMeshPro.
 Package Manager ▸ **Add package from git URL** (or **Add package from disk…** pointing at `package.json`), or add to `Packages/manifest.json`:
 
 ```json
-"com.ram.controller-tutorial-kit": "https://github.com/ramalingamthangamani/Controller-Tutorial-Kit.git#v1.0.0"
+"com.ram.controller-tutorial-kit": "https://github.com/ramalingamthangamani/unity-controller-tutorial-kit.git#v1.0.0"
 ```
 
 You can also copy the package folder into `Assets/` or export a `.unitypackage` via **Tools ▸ Controller Tutorial Kit ▸ Export Package…**.
@@ -215,3 +222,25 @@ in the headset.
 In `adb logcat -s Unity`, a healthy run logs nothing from `[ControllerTutorial]` at error
 level. `No input source` means the Meta adapter is not in the build. `No controller models on
 this rig` is information, not a fault: the card is drawing the controllers instead.
+
+---
+
+## Requirements
+
+- Unity **6000.0** (Unity 6) or newer
+- An XR rig with tracked controllers
+- Meta XR SDK and Unity UI / TextMeshPro are optional - the included adapters auto-enable when present
+
+## Documentation
+
+- [Documentation~/index.md](Documentation~/index.md) - full package guide
+- [CHANGELOG.md](CHANGELOG.md) - release history
+- [LICENSE.md](LICENSE.md) - MIT license
+
+## Contributing
+
+Issues and pull requests are welcome. For larger changes, please open an issue first so the approach can be discussed.
+
+## License
+
+MIT License — Copyright (c) 2026 VR Knee Surgery. See [LICENSE.md](LICENSE.md).
